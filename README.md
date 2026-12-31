@@ -7,7 +7,7 @@ built with React, TypeScript, Tailwind CSS and Zustand.
 
 ## Live Demonstration
 
-https://maarium.github.io/lingora/
+https://hamzaraouf.github.io/MakkahFurniturehouse/
 
 ## Key Features
 
@@ -83,7 +83,7 @@ Categories are generated automatically from active product inventory.
 
 ## Project Structure
 
-    lingora/
+    MakkahFurniturehouse/
     ├── public/
     ├── src/
     │   ├── assets/
@@ -103,8 +103,8 @@ Categories are generated automatically from active product inventory.
 
 ## Installation
 
-    git clone https://github.com/Maarium/lingora.git
-    cd lingora
+    git clone https://github.com/HamzaRaouf/MakkahFurniturehouse.git
+    cd MakkahFurniturehouse
     npm ci
     npm run dev
 
@@ -144,8 +144,10 @@ Typography:
 
 ## Deployment
 
-Static hosting through GitHub Pages with GitHub Actions
-for automated build and deployment.
+GitHub Actions automatically builds the `main` branch and deploys it to
+GitHub Pages at https://hamzaraouf.github.io/MakkahFurniturehouse/.
+If Pages has not been enabled yet, set the repository's Pages source to
+**GitHub Actions** under Settings → Pages.
 
 ## Project Limitations
 
@@ -161,7 +163,7 @@ for automated build and deployment.
 ## Project Ownership
 
 - Project: Makkah Furniture House
-- GitHub: https://github.com/Maarium/lingora
+- GitHub: https://github.com/HamzaRaouf/MakkahFurniturehouse
 - Year: 2026
 
 ---

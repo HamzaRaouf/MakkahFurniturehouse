@@ -4,7 +4,7 @@ import { useProductStore } from '../../store/productStore'
 import { initialProducts } from '../../data/products'
 import { getCategoryLabel, getImageUrl } from '../../utils/formatters'
 
-const siteUrl = 'https://maarium.github.io/lingora/'
+const siteUrl = 'https://hamzaraouf.github.io/MakkahFurniturehouse/'
 const brand = 'Makkah Furniture House'
 
 const defaultDescription =
